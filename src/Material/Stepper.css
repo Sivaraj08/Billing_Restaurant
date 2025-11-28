@@ -1,0 +1,121 @@
+.stepper-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .stepper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .stepper-label {
+    font-size: 16px;
+    color: #4a4a4a;
+  }
+  
+  .stepper-label label {
+    display: block;
+    font-weight: 600;
+    color: #007bff; /* Bright blue color for the label */
+  }
+  
+  .stepper-label span {
+    display: block;
+    font-size: 14px;
+    color: #888;
+  }
+  
+  .stepper-controls {
+    display: flex;
+    align-items: center;
+  }
+  
+  .stepper-button {
+    background-color: #f76c6c; /* Vibrant coral color for the buttons */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+  }
+  
+  .stepper-button:disabled {
+    background-color: #f0f0f0;
+    color: #ccc;
+    cursor: not-allowed;
+  }
+  
+  .stepper-button:hover:not(:disabled) {
+    background-color: #ff4c4c; /* Slightly darker coral on hover */
+  }
+  
+  .stepper-input {
+    width: 50px;
+    text-align: center;
+    font-size: 18px;
+    border: 1px solid #007bff; /* Bright blue border for the input */
+    border-radius: 8px;
+    background-color: #eaf4ff; /* Light blue background for the input */
+    height: 36px;
+    margin: 0 10px;
+  }
+  /* DatePicker.css */
+.date-picker-container {
+    width: 100%;
+    white-space: nowrap;
+    padding: 10px;
+    
+  }
+  
+  .date-picker-scroll {
+    display: flex;
+    justify-content: flex-start;
+  }
+  
+  .date-picker-item {
+    display: inline-block;
+    width: 60px;
+    height: 80px;
+    margin: 0 5px;
+    cursor: pointer;
+    text-align: center;
+    font-weight: bold;
+    background-color: #e0f7fa;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .date-picker-item:hover {
+    background-color: #b2ebf2;
+  }
+  
+  .date-number {
+    font-size: 24px;
+    color: #00796b;
+  }
+  
+  .day-name {
+    font-size: 16px;
+    color: #004d40;
+  }
+  
+  .date-picker-item.selected {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  .date-picker-item.selected .date-number,
+  .date-picker-item.selected .day-name {
+    color: white;
+  }
+  

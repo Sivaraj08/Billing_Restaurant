@@ -1,0 +1,84 @@
+.header-container {
+    background-color: #720044;
+    color: white;
+    font-family: Arial, sans-serif;
+  }
+  
+  .header-text {
+    font-size: 14px;
+    text-align: center;
+  }
+  
+  .header-divider {
+    height: 80px;
+    width: 1px; 
+    background-color: white; 
+    align-self: center; 
+  }
+  
+  .container {
+    background-color: #E0BBE4;
+    display: flex;
+    flex-direction: row; 
+    align-items: flex-start;
+    height: 1250px;
+  }
+  
+  .buttons {
+    display: flex;
+    flex-direction: column;
+    margin-right: 20px; /* Add some space between buttons and menu */
+  }
+  
+  .button {
+    border: 1px solid #D3D3D3;
+    border-radius: 10px;
+    height: 100px;
+    width: 250px;
+    padding: 10px ;
+    margin: 10px 0;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(48, 43, 43, 0.3);
+  }
+  
+  .button.selected {
+    background-color: #957DAD;
+    color: white;
+  }
+  
+  .button:not(.selected) {
+    background-color: white;
+    color: black;
+  }
+  
+  .menu {
+    display: flex;
+    flex-wrap: wrap; /* Allow items to wrap to the next line */
+    margin-top: 20px;
+  }
+  
+  .menu-item {
+    background-color: #f0f0f0;
+    height: 125px;
+    width: 125px;
+    border-radius: 10px;
+    margin: 5px;
+    cursor: pointer;
+    border: 1px solid #D3D3D3;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6); /* Add shadow */
+    flex: 1 1 calc(33.3333% - 10px); /* Ensure three items per row */
+    box-sizing: border-box;
+    text-align: center; /* Center the text */
+  }
+  
+  .menu-item.selected {
+    background-color: #957DAD;
+    color: white;
+  }
+  
+  .food-divider {
+    height: 1250px; /* Space above and below the line */
+    width: 1px; /* Width of the line */
+    background-color: white; /* Center align the divider */
+  }
+  
